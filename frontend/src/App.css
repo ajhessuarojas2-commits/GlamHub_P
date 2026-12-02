@@ -1,0 +1,108 @@
+@import './estilos.css';
+
+#root,
+.app {
+  min-height: 100vh;
+}
+
+.connection-error {
+  max-width: 700px;
+}
+
+.connection-error pre {
+  overflow: auto;
+  white-space: pre-wrap;
+}
+
+.cart-account-summary,
+.cart-login-prompt {
+  color: #7a6d85;
+  font-size: 14px;
+}
+
+.cart-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.cart-action {
+  background: #df7188;
+  margin: 0;
+}
+
+.cart-action.secondary {
+  background: #ddd1e2;
+  color: #5c3d75;
+}
+
+.quantity-control {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.quantity-control button {
+  margin: 0;
+  padding: 3px 8px;
+}
+
+.quantity-control .cart-quantity {
+  margin: 0;
+}
+
+.service-card .service-admin-toggle button {
+  margin-top: 0;
+}
+
+.service-card .service-price {
+  margin-bottom: 12px;
+}
+
+.auth-register-link {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  color: #806b98;
+  cursor: pointer;
+  display: inline-block;
+  font-size: 13px;
+  margin-top: 18px;
+  padding: 0;
+  text-align: left;
+}
+
+.auth-register-link:hover {
+  background: transparent;
+  box-shadow: none;
+  color: #5c3d75;
+  transform: none;
+}
+
+.profile-photo-form {
+  margin-bottom: 0;
+}
+
+.profile-photo-remove-form {
+  margin-top: 0;
+}
+
+.profile-photo-remove-form button {
+  margin-top: 10px;
+}
+
+.nav-menu-list .nav-menu-divider > a:first-child {
+  margin-top: 0;
+}
+
+.finance-row-action button {
+  white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+  .cart-actions .cart-action {
+    flex: 1 1 100%;
+  }
+}
